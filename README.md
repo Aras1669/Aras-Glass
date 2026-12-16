@@ -19,10 +19,10 @@ Bu proje, klasik bulanık cam görünümünün ötesine geçerek cam hissini har
 
 ## 🖱️ Nasıl Kullanılır?
 
-1. Proje dosyalarını aynı klasörde bulundurun.
-2. `index.html` dosyasını modern bir web tarayıcısında açın.
-3. Cam küreleri fareyle veya dokunmatik ekranla sürükleyerek hareketlerini deneyimleyin.
-4. Arka plan kontrolünü kullanarak farklı görünümler arasında geçiş yapın.
+1. kendi sitenizin index.html dosyasına <script src="aras-glass.js"></script> şeklinde bağlayın.
+2. herhangi bir <div> etiketlerine aras-glass="" eklerseniz kutu liquid glass olur.
+3. isterseniz ayarları değiştirebilirsiniz örnek: aras-glass="parilti: 1.5; kenar: 32; gokkusagi: 0.8; zoom: 1.2"
+4. parilti, kenardaki beyaz ışıkları ayarlar; kenar, efektin kenardan ne kadar uzaktan başlayacağını belirler; gokkusagi, kırmızı yeşil mavi olarak kırılma dercesini ayarlar; zoom, büyütme miktarını belirler.
 
 > **Not:** Projenin WebGL efektleri, `aras-glass.js` adlı cam motoruna bağlıdır. Bu dosyanın `index.html` ile aynı klasörde bulunması gerekir. Motor dosyası eksikse cam efektleri ve bunlara bağlı etkileşimler çalışmayabilir. WebGL desteği etkin olan güncel bir tarayıcı kullanılması önerilir.
 
