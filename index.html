@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08090d">
+  <meta name="description" content="Aras'ın Liquid Glass'ı — etkileşimli sıvı cam deneyimi.">
+  <title>Aras'ın Liquid Glass'ı</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="aras-glass.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="hero" id="hero">
+    <div class="intro" aria-label="Aras'ın Liquid Glass'ı tanıtımı">
+      <p class="eyebrow">INTERACTIVE MATERIAL STUDY</p>
+      <h1 id="mainTitle" aria-label="Aras'ın Liquid Glass'ı">Aras'ın Liquid Glass'ı</h1>
+      <p class="sub">Işığı hisset. Camı şekillendir.</p>
+      <div class="row" role="group" aria-label="Arka plan görünümü">
+        <button class="pill on" type="button" data-bg="pattern" aria-pressed="true">Desen</button>
+        <button class="pill" type="button" data-bg="image" aria-pressed="false">Görsel</button>
+      </div>
+      <p class="hint">Küreleri sürükleyerek ışığın kırılmasını keşfet</p>
+    </div>
+
+    <div class="orb orb-a" data-glass aria-label="Sürüklenebilir cam küre">
+      <span class="orb-label">sürükle<br>beni</span>
+    </div>
+    <div class="orb orb-b" data-glass aria-label="Sürüklenebilir cam küre">
+      <span class="orb-label">beni de</span>
+    </div>
+    <div class="orb orb-c" data-glass aria-label="Sürüklenebilir cam küre">
+      <span class="orb-label">üçüncü top</span>
+    </div>
+
+    <!--
+      Liquid Glass ayarları. Değerleri değiştirip sayfayı yenilemen yeterli.
+      Ondalık sayılar için nokta kullan: 0.75 gibi.
+
+      parilti    : Kenardaki ışık/parlama gücü (0 - 2)
+      kenar      : Cam kenarının kalınlığı (1 - 80)
+      gokkusagi  : Renk ayrışması / gökkuşağı etkisi (0 - 2)
+      yaklasma   : Kürelerin birbirine yaklaşınca birleşmeye başlaması (0 - 100)
+      zoom       : Camın büyüteç etkisi (0.5 - 3)
+      kirinim    : Işığın bükülme miktarı (0 - 2)
+      renk       : Beyaza doğru cam tonu (0 - 0.5)
+      golge      : Camların gölgesi (0 - 1)
+    -->
+    <div id="liquid-glass-settings" hidden>
+      parilti=0.75
+      kenar=25
+      gokkusagi=0.5
+      yaklasma=30
+      zoom=1.1
+      kirinim=0.75
+      renk=0.04
+      golge=0.35
+    </div>
+
+
+    <!--
+      Bağımsız cam efekti örneği:
+      <div aras-glass="parilti:1.5; kenar:32; gokkusagi:0.8">İçerik</div>
+      Yazılmayan değerler aras-glass.js içindeki varsayılanları kullanır.
+    -->
+    <p class="signature">ARAS'IN LIQUID GLASS'I <span>·</span> INTERACTIVE MATERIAL STUDY</p>
+  </main>
+</body>
+</html>
